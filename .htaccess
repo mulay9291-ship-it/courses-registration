@@ -1,0 +1,7 @@
+# Disable directory listing
+Options -Indexes
+
+# Protect sensitive backup and configuration files
+<FilesMatch "(\.env|\.sql|\.log|\.ini|\.bak)$">
+    Require all denied
+</FilesMatch>
